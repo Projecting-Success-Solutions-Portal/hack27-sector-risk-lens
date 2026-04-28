@@ -1,0 +1,130 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Speak Out Revolution \u2013 Breaking the Silence",
+      "challenge_description": "This challenge, presented by Speak Out Revolution, focuses on uncovering compelling, data\u2011driven evidence that demonstrates the real harm caused by the misuse of non\u2011disclosure agreements (NDAs) in cases of workplace bullying, harassment and abuse. Participants are asked to analyse and visualise anonymised survey data to reveal patterns of NDA misuse across organisations, sectors and geographies, producing robust insights that can support survivor\u2011centred legislative reform in the UK and internationally.",
+      "challenge_slug": "challenge1",
+      "team_name": "Sector Risk Lens",
+      "team_slug": "c",
+      "name": "hack27-sector-risk-lens",
+      "child_repo_path": "submissions/hack27-challenge1-c",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-sector-risk-lens.git",
+      "description": "Sector Risk Lens developed a sector\u2011level risk analysis that translates NDA misuse and reporting failures into clear, policy\u2011relevant signals. Using survey data and interpretable modelling, the team highlights where harmful behaviours concentrate and frames results in plain language suitable for non\u2011technical decision\u2011makers.",
+      "key_outcomes": "Improves policy clarity and confidence by converting complex analysis into forward\u2011looking risk signals, helping policymakers identify high\u2011risk sectors and prioritise reform actions with reduced interpretation effort.",
+      "important_files": [
+        {
+          "path": "3.0 Solution/hackathon-27-1c.ipynb",
+          "purpose": "Core analysis notebook demonstrating NDA misuse, reporting failures and career harm using survey data."
+        },
+        {
+          "path": "3.0 Solution/hackathon-27-1c-support.ipynb",
+          "purpose": "Supporting notebook introducing the Sector Risk Lens and interpretable risk drivers by sector."
+        },
+        {
+          "path": "3.0 Solution/Survey Improvements Document.docx",
+          "purpose": "Recommendations for improving survey design to strengthen future NDA misuse evidence."
+        },
+        {
+          "path": "4.0 Supporting Documentation/Judges Questions.docx",
+          "purpose": "Plain\u2011English explanations translating modelling outputs into policy\u2011ready insights."
+        }
+      ],
+      "required_fields": {
+        "summary": "An interpretable, sector\u2011based risk lens that shows where NDA misuse and reporting failures most strongly predict harm.",
+        "problem": "Policymakers need clear, actionable evidence linking NDAs and reporting systems to real outcomes without relying on technical modelling detail.",
+        "approach": "Analyse synthetic survey data with logistic regression and tree\u2011based models, then explain results using risk framing and SHAP interpretability.",
+        "deliverables": "Analysis notebooks, sector risk lens outputs, survey improvement recommendations and policy\u2011focused explanations."
+      },
+      "thumbnail_path": "4.0 Supporting Documentation/High-Risk Sector - Accountancy, Banking, Finance.png",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge1",
+        "python",
+        "jupyter",
+        "pandas",
+        "scikit-learn",
+        "xgboost",
+        "shap",
+        "ndas",
+        "risk-analysis",
+        "policy-evidence",
+        "survey-data",
+        "workplace-harassment"
+      ],
+      "technologies": [
+        "Python",
+        "Jupyter",
+        "pandas",
+        "scikit-learn",
+        "XGBoost",
+        "SHAP"
+      ],
+      "members": []
+    }
+  ]
+}
